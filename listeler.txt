@@ -1,0 +1,36 @@
+# 1- "Bmw, Mercedes, Opel, Mazda" elemanlarına sahip bir liste oluşturunuz.
+# 2- Liste Kaç elemanlıdır ?
+# 3- Listenin ilk ve son elemanı nedir ?
+# 4- Mazda değerini Toyota ile değiştirin.
+# 5- Mercedes listenin bir elemanı mıdır ?
+# 6- Listenin -2 indeksindeki değer nedir ?
+# 7- Listenin ilk 3 elemanını alın.
+# 8- Listenin son 2 elemanı yerine "Totoya" ve "Renault" değerlerini ekleyin.
+# 9- Listenin üzerine "Audi" ve "Nissan" değerlerini ekleyin.
+# 10- Listenin son elemanını silin.
+araba_listesi=['Bmw' ,'Mercedes' ,'Opel', 'Mazda']
+araba_adedi=len(araba_listesi)
+print("arabalar: " ,araba_listesi)
+print("arabaların adedi: " ,araba_adedi)
+ilk_eleman= araba_listesi[0]
+son_eleman = araba_listesi[len(araba_listesi)-1]
+print("ilk ve son arabalar: " ,ilk_eleman+ " ve " +son_eleman)
+index_numarasi= araba_listesi.index("Mazda")
+araba_listesi[index_numarasi]="toyota"
+print("Mazda yerine toyota ekleme:" ,araba_listesi)
+isFound='Mercedes' in araba_listesi
+if isFound:
+    print("Mercedes listenin içinde var")
+else:
+    print("bulunmadı")
+
+print("listedeki -2 inci araba sayısı: ",araba_listesi[-2])
+print("ilk üç  arabayı göster: ",araba_listesi[0:3:1])
+araba_listesi[-2:]= ['toyota' , 'Renault']
+print(araba_listesi)
+iki_araba_eklendi=['audi', 'nissan']
+son_araba_listesi= araba_listesi+iki_araba_eklendi
+print("iki araba daha eklendi  audi ve nissan: ",son_araba_listesi)
+son_araba_listesi[-2:0:1]
+print("hepsini al ama en sondaki elenmanı almaç: ",son_araba_listesi[:-1])
+print("bedrettin malla")
